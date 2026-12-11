@@ -1,4 +1,4 @@
-# CodeAlpha - Basic Chatbot
+# Basic Chatbot
 # A simple chatbot built with if-else statements.
 # It listens to what you type, matches it with answers it knows,
 # and replies. If it does not know the answer, it says so.
