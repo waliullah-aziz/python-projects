@@ -1,4 +1,4 @@
-# Hangman Game - CodeAlpha Python Internship, Task 2
+# Hangman Game
 # By Waliullah Aziz
 # The computer picks a secret word. The player guesses one letter at a time.
 # 6 wrong guesses are allowed. Guess the whole word before they run out!
