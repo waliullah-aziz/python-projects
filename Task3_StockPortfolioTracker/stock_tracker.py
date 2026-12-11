@@ -1,4 +1,4 @@
-# Stock Portfolio Tracker - CodeAlpha Python Internship, Task 3
+# Stock Portfolio Tracker
 # By Waliullah Aziz
 # A simple tracker: add shares, remove shares, and see the total value
 # of your portfolio. Prices are sample prices saved in a table below,
