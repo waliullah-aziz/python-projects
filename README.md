@@ -10,4 +10,4 @@ Small Python builds by Waliullah Aziz — written to be explained, not just run.
 
 Run any project with: `python3 <folder>/<file>.py`
 
-Built during the CodeAlpha Python Programming internship (Nov–Dec 2026).
+Built Nov-Dec 2026.
